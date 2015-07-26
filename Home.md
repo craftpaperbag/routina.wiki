@@ -3,6 +3,6 @@ Welcome to the routina wiki!
 ## Key Color
 
 
-![color.png](./color.png)
+![color.png](wiki/color.png)
 thanks IIIRO
 
